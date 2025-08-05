@@ -1,132 +1,135 @@
-# Email Auto-Responder AI Agent
+# AI Agents Collection
 
-An intelligent email management system that uses OpenAI's GPT-3.5 Turbo to automatically categorize, respond to, and manage emails through Gmail API integration.
+A comprehensive collection of AI agents built with modern frameworks including CrewAI, LangChain, and OpenAI. This repository contains multiple specialized agents for different use cases.
 
-## 🚀 Features
+## 🤖 Available Agents
 
-- **AI-Powered Email Categorization**: Automatically categorizes emails into different types (urgent, work, personal, spam, etc.)
-- **Smart Spam Detection**: Uses AI to identify and handle spam emails
-- **Auto-Reply System**: Generates contextually appropriate auto-replies for different email types
-- **High-Priority Notifications**: Alerts users about important emails that require attention
-- **Gmail Integration**: Seamless integration with Gmail API for real-time email processing
-- **Rate Limit Handling**: Built-in mechanisms to handle API rate limits gracefully
+### 1. Email Auto-Responder Agent
+- **File**: `gmail_email_agent.py`
+- **Purpose**: Automatically categorize, respond to, and manage emails through Gmail API
+- **Features**: AI-powered categorization, spam detection, auto-replies, notifications
+- **Documentation**: `README_EMAIL_AGENT.md`
+
+### 2. Instagram Management Agent
+- **File**: `instagram_management_agent.py`
+- **Purpose**: Create engaging Instagram content, optimize hashtags, analyze engagement
+- **Features**: Content creation, hashtag optimization, engagement analysis, content calendars
+- **Documentation**: `README_INSTAGRAM_AGENT.md`
+
+### 3. RAG Assignment Solutions
+- **File**: `RAG_Assignment_2_Solutions.ipynb`
+- **Purpose**: Complete solutions for RAG (Retrieval-Augmented Generation) exercises
+- **Features**: BM25 retrieval, semantic search, reciprocal rank fusion, RAG system implementation
+
+## 🚀 Quick Start
+
+### Email Auto-Responder
+```bash
+# Install dependencies
+pip install -r requirements_gmail.txt
+
+# Set up environment variables
+export OPENAI_API_KEY='your-openai-api-key'
+
+# Run the agent
+python gmail_email_agent.py
+```
+
+### Instagram Management
+```bash
+# Install dependencies
+pip install -r requirements_instagram.txt
+
+# Set up environment variables
+export OPENAI_API_KEY='your-openai-api-key'
+
+# Run the agent
+python instagram_management_agent.py
+```
 
 ## 📋 Requirements
 
 - Python 3.8+
 - OpenAI API key
-- Gmail API credentials
-- Google Cloud Project with Gmail API enabled
+- Gmail API credentials (for email agent)
+- Internet connection (for Instagram hashtag research)
 
 ## 🛠️ Installation
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/yourusername/email-auto-responder-agent.git
-   cd email-auto-responder-agent
+   git clone https://github.com/yourusername/ai-agents-collection.git
+   cd ai-agents-collection
    ```
 
 2. **Install dependencies**:
    ```bash
+   # For email agent
    pip install -r requirements_gmail.txt
+   
+   # For Instagram agent
+   pip install -r requirements_instagram.txt
    ```
 
 3. **Set up environment variables**:
-   - Create a `.env` file with your OpenAI API key:
-     ```
-     OPENAI_API_KEY=your-openai-api-key-here
-     ```
-
-4. **Set up Gmail API credentials**:
-   - Follow the instructions in `GMAIL_SETUP_GUIDE.md`
-   - Place your `credentials.json` file in the project directory
+   ```bash
+   export OPENAI_API_KEY='your-openai-api-key'
+   ```
 
 ## 🔧 Configuration
 
-### OpenAI API Setup
-1. Get your API key from [OpenAI Platform](https://platform.openai.com/api-keys)
-2. Add it to your `.env` file
+### Email Agent Setup
+1. Follow the instructions in `GMAIL_SETUP_GUIDE.md`
+2. Place your `credentials.json` file in the project directory
+3. Configure your Gmail account settings
 
-### Gmail API Setup
-1. Go to [Google Cloud Console](https://console.developers.google.com/)
-2. Create a new project or select existing
-3. Enable Gmail API
-4. Create OAuth 2.0 credentials
-5. Download credentials as `credentials.json`
-6. Place `credentials.json` in the project directory
-
-## 🚀 Usage
-
-Run the email agent:
-
-```bash
-python gmail_email_agent.py
-```
-
-The agent will:
-- Authenticate with Gmail
-- Process unread emails automatically
-- Categorize emails using AI
-- Detect and handle spam
-- Send auto-replies when appropriate
-- Notify about high-priority emails
+### Instagram Agent Setup
+1. Set your OpenAI API key
+2. Customize brand name and niche in the agent initialization
+3. Configure posting preferences and content themes
 
 ## 📁 Project Structure
 
 ```
-email-auto-responder-agent/
-├── gmail_email_agent.py          # Main email processing agent
-├── requirements_gmail.txt         # Python dependencies
-├── README.md                     # This file
-├── GMAIL_SETUP_GUIDE.md         # Detailed Gmail API setup guide
-├── README_EMAIL_AGENT.md         # Technical documentation
-└── credentials.json              # Gmail API credentials (not in repo)
+ai-agents-collection/
+├── gmail_email_agent.py              # Email auto-responder agent
+├── instagram_management_agent.py      # Instagram management agent
+├── requirements_gmail.txt             # Email agent dependencies
+├── requirements_instagram.txt         # Instagram agent dependencies
+├── README.md                         # This file
+├── README_EMAIL_AGENT.md             # Email agent documentation
+├── README_INSTAGRAM_AGENT.md         # Instagram agent documentation
+├── GMAIL_SETUP_GUIDE.md             # Gmail API setup guide
+├── RAG_Assignment_2_Solutions.ipynb  # RAG assignment solutions
+└── credentials.json                  # Gmail API credentials (not in repo)
 ```
 
-## 🔍 Email Categories
+## 🎯 Use Cases
 
-The agent categorizes emails into:
-- **Urgent**: High priority, requires immediate attention
-- **Work**: Work-related emails
-- **Personal**: Personal emails
-- **Spam**: Suspicious or unwanted emails
-- **Newsletter**: Newsletters and subscriptions
-- **Support**: Customer support or help requests
-- **Meeting**: Meeting invitations and scheduling
-- **General**: General emails
+### Email Management
+- **Automated Email Processing**: Categorize and respond to emails automatically
+- **Spam Detection**: AI-powered spam filtering and handling
+- **Priority Notifications**: Alert users about high-priority emails
+- **Auto-Reply System**: Generate contextually appropriate responses
 
-## 🛡️ Spam Detection
+### Instagram Management
+- **Content Creation**: Generate engaging Instagram posts and captions
+- **Hashtag Optimization**: Research and recommend optimal hashtags
+- **Engagement Analysis**: Analyze post performance and provide insights
+- **Content Planning**: Create content calendars and posting schedules
 
-The agent uses AI to detect spam based on:
-- Suspicious sender patterns
-- Urgency tactics
-- Unrealistic offers
-- Poor grammar/spelling
-- Suspicious links
-- Unusual formatting
-
-## 📧 Auto-Reply Types
-
-- **Urgent acknowledgment**: For high-priority emails
-- **Meeting confirmation**: For meeting invitations
-- **General acknowledgment**: For standard emails
-
-## ⚙️ Configuration Options
-
-You can modify the agent behavior by editing `gmail_email_agent.py`:
-
-- `max_emails`: Number of emails to process per cycle (default: 5)
-- `interval_seconds`: Time between email checks (default: 30)
-- Email categories and keywords
-- Spam detection rules
-- Auto-reply templates
+### RAG System
+- **Information Retrieval**: Implement BM25 and semantic search
+- **Document Processing**: Process and analyze large document collections
+- **Question Answering**: Build intelligent Q&A systems
+- **Content Generation**: Generate responses based on retrieved information
 
 ## 🔒 Security
 
 - API keys are stored in environment variables
 - Gmail credentials are stored locally
 - No sensitive data is logged
-- OAuth 2.0 authentication for Gmail access
+- Secure API communication
 
 ## 🤝 Contributing
 
@@ -143,19 +146,19 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## 🆘 Support
 
 If you encounter any issues:
-1. Check the `GMAIL_SETUP_GUIDE.md` for setup instructions
-2. Ensure all dependencies are installed
-3. Verify your API keys are correct
-4. Check that Gmail API is enabled in your Google Cloud project
+1. Check that all dependencies are installed
+2. Verify your API keys are correct
+3. Ensure you have the required credentials
+4. Check the individual agent documentation
 
 ## 🔄 Updates
 
-The agent runs continuously and will:
-- Check for new emails every 30 seconds (configurable)
-- Process up to 5 emails per cycle (configurable)
-- Handle rate limits automatically
-- Provide real-time status updates
+The agents continuously improve by:
+- Staying updated with API changes
+- Adapting to new algorithms and features
+- Optimizing for better performance
+- Adding new capabilities and use cases
 
 ---
 
-**Note**: This agent requires active internet connection and valid API credentials to function properly. 
+**Note**: Each agent requires specific API keys and credentials. Please refer to individual documentation for setup instructions. 
