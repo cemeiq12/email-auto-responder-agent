@@ -1,0 +1,24 @@
+# Requirements for Gmail Email Agent
+# Install with: pip install -r requirements_gmail.txt
+
+# Core LangChain dependencies
+langchain>=0.1.0
+langchain-openai>=0.0.5
+
+# Gmail API dependencies
+google-auth-oauthlib>=1.0.0
+google-auth-httplib2>=0.1.0
+google-api-python-client>=2.0.0
+
+# Environment and configuration
+python-decouple>=3.8
+
+# For data handling
+pandas>=2.0.0
+numpy>=1.24.0
+
+# For enhanced functionality
+openai>=1.0.0
+
+# For email processing
+email-validator>=2.0.0 
